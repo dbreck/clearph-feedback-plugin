@@ -56,7 +56,9 @@ class Embed {
 			echo '<script>window.CLEARPH_FEEDBACK_DEV_MODE=true;</script>' . "\n";
 		}
 
-		echo '<script src="' . esc_url( $embed_origin . '/embed.js' ) . '?apikey=' . esc_attr( $api_key ) . '" async></script>' . "\n";
+		// Version-bust the loader URL with the plugin version so a plugin update
+		// flushes the browser-cached embed.js (its URL has no content hash).
+		echo '<script src="' . esc_url( $embed_origin . '/embed.js' ) . '?v=' . rawurlencode( CLEARPH_FEEDBACK_VERSION ) . '&apikey=' . esc_attr( $api_key ) . '" async></script>' . "\n";
 	}
 
 	/**

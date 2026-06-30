@@ -4,7 +4,7 @@
  * Plugin URI:        https://feedback.clearph.com
  * Update URI:        https://github.com/dbreck/clearph-feedback-plugin
  * Description:       ClearPH Design feedback tool — embed loader + WP-bridged identity. MVP stub.
- * Version:           0.4.0
+ * Version:           0.4.1
  * Author:            ClearPH Design
  * Author URI:        https://clearph.com
  * License:           GPL-2.0+
@@ -19,7 +19,7 @@ if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
-define( 'CLEARPH_FEEDBACK_VERSION', '0.4.0' );
+define( 'CLEARPH_FEEDBACK_VERSION', '0.4.1' );
 define( 'CLEARPH_FEEDBACK_DIR', plugin_dir_path( __FILE__ ) );
 
 require_once CLEARPH_FEEDBACK_DIR . 'includes/Settings.php';

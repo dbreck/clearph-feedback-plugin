@@ -4,7 +4,7 @@ Tags: feedback, annotations
 Requires at least: 5.8
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,6 +40,9 @@ Contact ClearPH Design. They will provide credentials tied to your specific site
 Yes. Set the Embed Origin field to `http://localhost:3000` while developing.
 
 == Changelog ==
+
+= 0.4.1 =
+* Version-bust the embed loader URL with the plugin version so plugin updates flush the browser-cached embed.js.
 
 = 0.4.0 =
 * One-click WordPress updates via self-hosted GitHub Releases (Plugin Update Checker). Updates now appear on the Plugins screen like any WP.org plugin.
